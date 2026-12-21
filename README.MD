@@ -155,6 +155,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Podcast Tracker](http://www.podcasttracker.com/) -  Lets you log, aggregate and export your podcast listening history (Web).
 
 ### Mind & Cognition
+- [Reaction, Stroop & Chimp Test](https://play.google.com/store/apps/details?id=com.play3rs.mindspeed) - Measure your reaction time, Stroop interference and short-term memory over time, with a daily profile that works offline (Android).
 
 ### Mood
 - [MoodCast](https://2appstudio.com/moodcast/) - Keep track of your daily mood & activities (Android).
